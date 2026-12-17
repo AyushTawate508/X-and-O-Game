@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: linear-gradient(120deg, #9225e8, #4700e8);
+    width: 600px;
+    max-width: 100%;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+button {
+    padding: 8px 15px;
+    background: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #eeeeee;
+}
+
+.info {
+    display: flex;
+    justify-content: space-around;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+#restart {
+    margin-bottom: 15px;
+}
+
+#gameBoard {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 5px;
+    max-width: 420px;
+    margin: auto;
+}
+
+.card {
+    aspect-ratio: 1;
+    background: white;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    cursor: pointer;
+    color: #333;
+    padding: 0;
+}
+
+.card.hidden {
+    background: #7020db;
+    color: transparent;
+}
+
+.card.matched {
+    background: #d4ffd4;
+    cursor: default;
+}
+
+#result {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+/* Dark Mode */
+
+body.dark {
+    background: #151515;
+}
+
+body.dark .container {
+    background: linear-gradient(120deg, #351055, #19004a);
+}
+
+body.dark .card:not(.hidden) {
+    background: #333;
+    color: white;
+}
+
+body.dark .card.matched {
+    background: #205c39;
+}
+
+@media (max-width: 450px) {
+    .container {
+        padding: 15px 10px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .card {
+        font-size: 20px;
+    }
+}
