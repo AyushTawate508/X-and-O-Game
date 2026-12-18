@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #151515;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    padding: 15px;
+}
+
+h1 {
+    color: #55ff55;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px green;
+}
+
+.game-info {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 15px;
+}
+
+.game-info h3 {
+    color: #ffcc00;
+}
+
+canvas {
+    background: #50524d;
+    border: 4px solid #258b25;
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+    cursor: crosshair;
+}
+
+.controls {
+    margin-top: 15px;
+    line-height: 25px;
+    color: #cccccc;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #32cd32;
+    color: #111;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #228b22;
+    color: white;
+}

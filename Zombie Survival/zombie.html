@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombie Survival Game</title>
+    <link rel="stylesheet" href="zombie.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🧟 Zombie Survival 🧟</h1>
+
+        <div class="game-info">
+            <h3>Score: <span id="score">0</span></h3>
+            <h3>Health: <span id="health">100</span></h3>
+            <h3>Wave: <span id="wave">1</span></h3>
+        </div>
+
+        <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+        <div class="controls">
+            <p>🎮 Move: W A S D or Arrow Keys</p>
+            <p>🔫 Shoot: Space or Mouse Click</p>
+            <p>🖱️ Aim: Move Mouse</p>
+        </div>
+
+        <button id="restartBtn">Restart Game</button>
+
+    </div>
+
+    <script src="zombie.js"></script>
+
+</body>
+</html>
