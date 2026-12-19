@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #153b70, #58b5e8);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    text-align: center;
+    width: 100%;
+    max-width: 850px;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px #243b60;
+}
+
+.game-box {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    border: 5px solid #292929;
+    border-radius: 15px;
+    background: #65bff2;
+}
+
+.game-info {
+    background: #292929;
+    color: white;
+    padding: 12px 8px;
+    display: flex;
+    justify-content: space-around;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.controls button {
+    padding: 15px 24px;
+    font-size: 22px;
+    background: #ffcc00;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    touch-action: none;
+    user-select: none;
+    box-shadow: 0 5px #bb8d00;
+}
+
+.controls button:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px #bb8d00;
+}
+
+p {
+    margin-top: 10px;
+    color: white;
+}
+
+#resetBtn,
+#restartBtn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #ff5252;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#resetBtn:hover,
+#restartBtn:hover {
+    background: #e33434;
+}
+
+.game-message {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.78);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 5;
+}
+
+.game-message[hidden] {
+    display: none;
+}
+
+.game-message h2 {
+    color: #ffcc00;
+    font-size: 32px;
+}
+
+.game-message p {
+    font-size: 18px;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turbo Track Racing</title>
+    <link rel="stylesheet" href="car.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <div>
+            <h1>🏎️ TURBO TRACK</h1>
+            <p>ULTIMATE RACING CHAMPIONSHIP</p>
+        </div>
+        <span class="badge">🏆 3 LAP RACE</span>
+    </header>
+
+    <div class="dashboard">
+        <div>
+            <small>POSITION</small>
+            <strong id="position">1 / 4</strong>
+        </div>
+        <div>
+            <small>LAP</small>
+            <strong id="lap">1 / 3</strong>
+        </div>
+        <div>
+            <small>RACE TIME</small>
+            <strong id="timer">00:00.0</strong>
+        </div>
+        <div>
+            <small>SPEED</small>
+            <strong><span id="speed">0</span> <small>KM/H</small></strong>
+        </div>
+    </div>
+
+    <div class="game-area">
+        <canvas id="gameCanvas" width="900" height="500"></canvas>
+
+        <div id="overlay" class="overlay">
+            <h2 id="overlayTitle">🏁 READY TO RACE?</h2>
+            <p id="overlayText">
+                Race against 3 computer drivers and finish first!
+            </p>
+            <button id="startBtn">🏎️ START RACE</button>
+        </div>
+
+        <div id="countdown" class="countdown" hidden>3</div>
+    </div>
+
+    <div class="actions">
+        <button id="pauseBtn">⏸ PAUSE</button>
+        <button id="restartBtn">🔄 RESTART</button>
+    </div>
+
+    <div class="mobile-controls">
+        <button id="leftBtn">◀</button>
+        <div class="pedals">
+            <button id="accelerateBtn">▲ GAS</button>
+            <button id="brakeBtn">▼ BRAKE</button>
+        </div>
+        <button id="rightBtn">▶</button>
+    </div>
+
+    <div class="instructions">
+        <h3>🎮 CONTROLS</h3>
+        <p>⬆️ / W: Accelerate &nbsp; ⬇️ / S: Brake</p>
+        <p>⬅️ / A: Steer Left &nbsp; ➡️ / D: Steer Right</p>
+        <p>Stay on the road and complete all three laps!</p>
+    </div>
+
+</div>
+
+<script src="car.js"></script>
+</body>
+</html>

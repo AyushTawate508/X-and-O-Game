@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(
+        circle at top,
+        #24385a,
+        #0a1020 75%
+    );
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #ffcc00;
+    text-shadow: 0 0 15px #ff990077;
+}
+
+header p {
+    color: #91a1bc;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+.badge {
+    background: #ffcc00;
+    color: black;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.dashboard div {
+    padding: 15px;
+    text-align: center;
+    background: #19243a;
+    border: 1px solid #354563;
+    border-radius: 10px;
+}
+
+.dashboard small {
+    display: block;
+    color: #94a3b8;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.dashboard strong {
+    color: #ffdf55;
+    font-size: 23px;
+}
+
+.dashboard strong small {
+    display: inline;
+    font-size: 11px;
+}
+
+.game-area {
+    position: relative;
+    border: 5px solid #354563;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px #0008;
+}
+
+canvas {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #7a9f45;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(3, 8, 20, 0.87);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+.overlay[hidden],
+.countdown[hidden] {
+    display: none;
+}
+
+.overlay h2 {
+    color: #ffcc00;
+    font-size: clamp(24px, 5vw, 40px);
+}
+
+.overlay p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+.countdown {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-weight: 900;
+    font-size: 100px;
+    color: #ffdf33;
+    text-shadow: 0 5px 15px black;
+    pointer-events: none;
+}
+
+button {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.15s;
+}
+
+#startBtn {
+    background: #ffcc00;
+    color: #151515;
+}
+
+#startBtn:hover {
+    background: #ffe16c;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+#pauseBtn {
+    background: #24bf79;
+    color: white;
+}
+
+#restartBtn {
+    background: #f04b58;
+    color: white;
+}
+
+.mobile-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 22px 0;
+}
+
+.mobile-controls button {
+    background: #273955;
+    color: white;
+    border: 2px solid #5b759b;
+    min-width: 75px;
+    min-height: 60px;
+    font-size: 20px;
+    touch-action: none;
+    user-select: none;
+}
+
+.mobile-controls button:active {
+    background: #ffcc00;
+    color: black;
+}
+
+.pedals {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+
+#accelerateBtn {
+    background: #168b54;
+}
+
+#brakeBtn {
+    background: #b93240;
+}
+
+.instructions {
+    text-align: center;
+    background: #19243a;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.instructions h3 {
+    color: #ffcc00;
+    margin-bottom: 12px;
+}
+
+.instructions p {
+    color: #bec9d9;
+    margin: 8px;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    header p {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .badge {
+        font-size: 10px;
+        padding: 8px;
+    }
+
+    .dashboard {
+        gap: 5px;
+    }
+
+    .dashboard div {
+        padding: 10px 3px;
+    }
+
+    .dashboard strong {
+        font-size: 15px;
+    }
+
+    .dashboard small {
+        font-size: 9px;
+    }
+
+    .mobile-controls {
+        gap: 10px;
+    }
+
+    .mobile-controls button {
+        min-width: 65px;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .overlay p {
+        font-size: 13px;
+    }
+}

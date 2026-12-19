@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>2D Platformer Game</title>
+
+    <link rel="stylesheet" href="platform.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <h1>🍓 Strawberry Adventure ⭐</h1>
+
+        <div class="game-box">
+
+            <div class="game-info">
+
+                <span id="lives">❤️❤️❤️</span>
+
+                <span id="level">LEVEL 1</span>
+
+                <span id="timer">TIME 60</span>
+
+                <span id="score">SCORE: 0</span>
+
+            </div>
+
+            <canvas id="gameCanvas"
+                    width="800"
+                    height="400">
+            </canvas>
+
+            <div id="gameMessage" class="game-message" hidden>
+                <h2 id="messageTitle">Game Over</h2>
+                <p id="messageText"></p>
+                <button id="restartBtn">Play Again</button>
+            </div>
+
+        </div>
+
+        <div class="controls">
+
+            <button id="leftBtn">⬅️</button>
+
+            <button id="jumpBtn">⬆️ JUMP</button>
+
+            <button id="rightBtn">➡️</button>
+
+        </div>
+
+        <p>Use Arrow Keys or A/D to move</p>
+        <p>Press Space, W, or Arrow Up to jump</p>
+
+        <button id="resetBtn">🔄 Restart Game</button>
+
+    </div>
+
+    <script src="platform.js"></script>
+
+</body>
+</html>
